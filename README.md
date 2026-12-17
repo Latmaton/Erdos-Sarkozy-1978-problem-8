@@ -4,9 +4,9 @@
 
 Let $\mathcal A$ be a set of positive integers with counting function $A(x)$. Write
 
-$$
-D_{\mathcal A}(x)=\#\{(a,b)\in\mathcal A^2 : a<b\le x,\ a\mid b\}.
-$$
+```math
+D_{\mathcal{A}}(x)=\sum_{\substack{a,b\in\mathcal{A}\\ a < b\le x,\ a\mid b}}1.
+```
 
 In [1970, p. 47](https://www.renyi.hu/~p_erdos/1970-09.pdf#page=13), Erdős, Sárközy and Szemerédi conjectured that
 
@@ -23,7 +23,7 @@ We prove this conjecture, listed again as [Problem 8 by Erdős and Sárközy in 
 **Theorem 1.1.** Let $0\le \alpha<1$ be fixed and let $\log_j$ denote the $j$-fold iterated natural logarithm. If $A(x)\gg x/(\log_2 x)^\alpha$, then for some $c>0$ and arbitrarily large $x$,
 
 $$
-D_{\mathcal A}(x)>x\exp\left\{c(\log_2 x)^{(1-\alpha)/2}\log_3 x\right\}.
+D_{\mathcal A}(x)>x\exp\left\lbrace c(\log_2 x)^{(1-\alpha)/2}\log_3 x\right\rbrace.
 $$
 
 The conjecture follows by taking $\alpha=1/2$. For $\alpha=0$ this estimate was proved under the weaker assumption of positive upper logarithmic density by [Erdős, Sárközy and Szemerédi in 1966](https://www.renyi.hu/~p_erdos/1966-15.pdf#page=2).
